@@ -17,3 +17,5 @@ This is a list of "all" resources that are needed to extend WordPress as develop
 
 - **[Plugin boilerplate generator](https://wppb.me/)** - To speed up the development process for new plugins it can be helpful to start with a boilerplate that already includes the main WordPress functionality. This is a service that creates those plates.
 - **[Mozart](https://github.com/coenjacobs/mozart/)** - Wraps all your projects dependencies in your own namespace, in order to prevent conflicts with other plugins loading the same dependencies in different versions.
+- **[WP Release Check](https://github.com/HafizMohsinRaza/wp-release-check)** - Compare a plugin ZIP with the previous release to catch downgrades, changed installation folders and stale readme tags before publishing.
+- **[WP Release Lab](https://github.com/HafizMohsinRaza/wp-release-lab)** - Generate synthetic plugin ZIPs to test a release workflow without using private plugin code.
